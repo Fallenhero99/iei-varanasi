@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEI Varanasi Local Centre — The Institution of Engineers (India)</title>
+  <meta name="description" content="Official website of the Varanasi Local Centre of The Institution of Engineers (India) — engineering professionals promoting technical excellence in Varanasi.">
+  <link rel="icon" type="image/svg+xml" href="images/logo.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ============ SHARED HEADER (keep identical across all pages) ============ -->
+  <header>
+    <!-- Top strip -->
+    <div class="topbar">
+      <div class="container">
+        <div class="topbar__contact">
+          <span>✉ <a href="mailto:info@ieivaranasi.org">info@ieivaranasi.org</a></span>
+          <span>✆ <a href="tel:+915420000000">+91 542 000 0000</a></span>
+        </div>
+        <div class="topbar__social">
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="Twitter">Twitter</a>
+          <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a href="#" aria-label="YouTube">YouTube</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Nav bar -->
+    <nav class="navbar">
+      <div class="container navbar__inner">
+        <a class="brand" href="index.html">
+          <img src="images/logo.svg" alt="IEI Varanasi logo">
+          <span class="brand__text">
+            <b>IEI Varanasi</b>
+            <small>Local Centre</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-menu">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="nav-menu" id="primary-menu">
+          <li class="is-active"><a href="index.html">Home</a></li>
+          <li class="has-drop">
+            <a href="about.html">About</a>
+            <ul class="dropdown">
+              <li><a href="about.html">About the Centre</a></li>
+              <li><a href="office-bearers.html">Office Bearers</a></li>
+            </ul>
+          </li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="events.html">Events &amp; Activities</a></li>
+          <li class="has-drop">
+            <a href="technical-divisions.html">Technical Divisions</a>
+            <ul class="dropdown">
+              <li><a href="technical-divisions.html#civil">Civil Engineering</a></li>
+              <li><a href="technical-divisions.html#mechanical">Mechanical Engineering</a></li>
+              <li><a href="technical-divisions.html#electrical">Electrical Engineering</a></li>
+              <li><a href="technical-divisions.html#computer">Computer Engineering</a></li>
+              <li><a href="technical-divisions.html">All Divisions</a></li>
+            </ul>
+          </li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+    <div class="nav-backdrop"></div>
+  </header>
+  <!-- ============ /SHARED HEADER ============ -->
+
+  <!-- Announcements strip -->
+  <div class="announce" aria-label="Announcements">
+    <div class="announce__label">Announcements</div>
+    <div class="announce__viewport">
+      <!-- PLACEHOLDER announcements — edit these spans -->
+      <div class="announce__track">
+        <span>Annual Technical Convention 2026 — registrations now open</span>
+        <span>Guest lecture on Sustainable Infrastructure — 12 Sept 2026</span>
+        <span>Membership renewal window closes 30 Sept 2026</span>
+        <span>Student Chapter poster competition results announced</span>
+        <!-- duplicate set for seamless loop -->
+        <span>Annual Technical Convention 2026 — registrations now open</span>
+        <span>Guest lecture on Sustainable Infrastructure — 12 Sept 2026</span>
+        <span>Membership renewal window closes 30 Sept 2026</span>
+        <span>Student Chapter poster competition results announced</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============ HERO SLIDER ============ -->
+  <section class="hero" data-slider>
+    <div class="hero__slides">
+      <div class="hero__slide is-active" style="background-image:url('images/hero1.svg')">
+        <div class="container">
+          <div class="hero__caption">
+            <small>The Institution of Engineers (India)</small>
+            <h1>Varanasi Local Centre</h1>
+            <p>Advancing engineering knowledge and professional excellence among engineers across the Varanasi region.</p>
+            <a class="btn" href="membership.html">Become a Member</a>
+            <a class="btn btn--ghost" href="about.html">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__slide" style="background-image:url('images/hero2.svg')">
+        <div class="container">
+          <div class="hero__caption">
+            <small>Knowledge Sharing</small>
+            <h1>Seminars, Lectures &amp; Workshops</h1>
+            <p>Regular technical programmes connecting practising engineers, academia and industry.</p>
+            <a class="btn" href="events.html">View Events</a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__slide" style="background-image:url('images/hero3.svg')">
+        <div class="container">
+          <div class="hero__caption">
+            <small>Nurturing Talent</small>
+            <h1>Student Chapters &amp; Outreach</h1>
+            <p>Encouraging young engineers through competitions, site visits and mentorship.</p>
+            <a class="btn" href="events.html">Get Involved</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="hero__btn hero__btn--prev" aria-label="Previous slide">&#10094;</button>
+    <button class="hero__btn hero__btn--next" aria-label="Next slide">&#10095;</button>
+    <div class="hero__dots" aria-label="Slide navigation"></div>
+  </section>
+
+  <!-- ============ WELCOME / INTRO ============ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Welcome to IEI Varanasi Local Centre</h2>
+        <p>One of the local centres of The Institution of Engineers (India), the world's largest multi-disciplinary body of professional engineers.</p>
+      </div>
+      <div class="grid grid--3">
+        <div class="feature">
+          <div class="feature__icon">◈</div>
+          <h3>Professional Community</h3>
+          <p><span class="ph">Placeholder:</span> A vibrant network of Corporate and Institutional members from all engineering disciplines in and around Varanasi.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">✦</div>
+          <h3>Technical Excellence</h3>
+          <p><span class="ph">Placeholder:</span> Regular seminars, technical talks and workshops that keep members abreast of the latest developments.</p>
+        </div>
+        <div class="feature">
+          <div class="feature__icon">❖</div>
+          <h3>Continuing Education</h3>
+          <p><span class="ph">Placeholder:</span> Support for professional development, publications and recognised engineering qualifications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS BAND ============ -->
+  <section class="section stats">
+    <div class="container">
+      <div class="grid grid--4">
+        <div><div class="stat__num">1200<span>+</span></div><div class="stat__label">Members</div></div>
+        <div><div class="stat__num">45<span>+</span></div><div class="stat__label">Events / Year</div></div>
+        <div><div class="stat__num">15</div><div class="stat__label">Technical Divisions</div></div>
+        <div><div class="stat__num">8</div><div class="stat__label">Student Chapters</div></div>
+      </div>
+      <p class="text-center" style="margin:22px 0 0"><span class="ph-note">Placeholder figures — replace with actual numbers</span></p>
+    </div>
+  </section>
+
+  <!-- ============ UPCOMING EVENTS ============ -->
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Upcoming Events &amp; Activities</h2>
+        <p>Highlights from our calendar of technical and professional programmes.</p>
+      </div>
+      <div class="grid grid--3">
+        <article class="card">
+          <div class="card__media"><img src="images/card1.svg" alt="Event placeholder"></div>
+          <div class="card__body">
+            <span class="card__tag">Seminar</span>
+            <h3>Sustainable Infrastructure</h3>
+            <p><span class="ph">Placeholder description.</span> A half-day seminar on green building practices and resilient urban infrastructure.</p>
+            <small style="color:var(--muted)">📅 12 Sept 2026 · NCC Building, BHU</small>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="images/card2.svg" alt="Event placeholder"></div>
+          <div class="card__body">
+            <span class="card__tag">Workshop</span>
+            <h3>AI in Engineering Practice</h3>
+            <p><span class="ph">Placeholder description.</span> Hands-on workshop exploring practical applications of AI tools for engineers.</p>
+            <small style="color:var(--muted)">📅 27 Sept 2026 · NCC Building, BHU</small>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media"><img src="images/card3.svg" alt="Event placeholder"></div>
+          <div class="card__body">
+            <span class="card__tag">Convention</span>
+            <h3>Annual Technical Convention</h3>
+            <p><span class="ph">Placeholder description.</span> Flagship annual gathering with keynote talks, paper presentations and awards.</p>
+            <small style="color:var(--muted)">📅 18 Oct 2026 · NCC Building, BHU</small>
+          </div>
+        </article>
+      </div>
+      <p class="text-center" style="margin-top:30px"><a class="btn btn--navy" href="events.html">View All Events</a></p>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section" style="background:var(--navy-800);color:#fff">
+    <div class="container text-center">
+      <h2 style="color:#fff">Join the Engineering Community of Varanasi</h2>
+      <p style="max-width:640px;margin:12px auto 24px;color:#dce3f0">Become a part of The Institution of Engineers (India), Varanasi Local Centre, and connect with peers across every engineering discipline.</p>
+      <a class="btn" href="membership.html">Apply for Membership</a>
+      <a class="btn btn--ghost" href="contact.html">Contact Us</a>
+    </div>
+  </section>
+
+  <!-- ============ SHARED FOOTER (keep identical across all pages) ============ -->
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container grid grid--4">
+        <div>
+          <div class="footer__brand">
+            <img src="images/logo.svg" alt="IEI Varanasi logo">
+            <b>IEI Varanasi<br>Local Centre</b>
+          </div>
+          <p>The Varanasi Local Centre of The Institution of Engineers (India), serving engineers across every discipline.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">t</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About the Centre</a></li>
+            <li><a href="office-bearers.html">Office Bearers</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="events.html">Events &amp; Activities</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="technical-divisions.html">Technical Divisions</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="https://www.ieindia.org" target="_blank" rel="noopener">IEI National (ieindia.org)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Reach Us</h4>
+          <ul>
+            <li>📍 NCC Building, BHU,<br>Varanasi, Uttar Pradesh, India</li>
+            <li>✉ <a href="mailto:info@ieivaranasi.org">info@ieivaranasi.org</a></li>
+            <li>✆ <a href="tel:+915420000000">+91 542 000 0000</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        © <span id="year">2026</span> IEI Varanasi Local Centre. All rights reserved. ·
+        <span class="ph-note">Placeholder contact details — please replace</span>
+      </div>
+    </div>
+  </footer>
+  <!-- ============ /SHARED FOOTER ============ -->
+
+  <script src="js/main.js"></script>
+</body>
+</html>

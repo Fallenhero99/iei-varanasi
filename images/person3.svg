@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <rect width="500" height="500" fill="#e7ebf1"/>
+  <circle cx="250" cy="195" r="90" fill="#b8c0cf"/>
+  <path d="M110 470c0-95 63-150 140-150s140 55 140 150z" fill="#b8c0cf"/>
+  <text x="250" y="486" font-family="Arial, sans-serif" font-size="20" fill="#7a869a" text-anchor="middle">PHOTO — Bearer 3</text>
+</svg>
